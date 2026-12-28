@@ -115,10 +115,14 @@ fs.writeFileSync(
 );
 
 // check for broken plugins
+// check for broken plugins
 for (let language in languages) {
-  const tsFiles = fs.readdirSync(
-    path.join('./src/plugins', language.toLocaleLowerCase()),
-  );
+  const langPath = path.join('./src/plugins', language.toLocaleLowerCase());
+
+  if (!fs.existsSync(langPath)) continue;
+
+  const tsFiles = fs.readdirSync(langPath);
+
   tsFiles
     .filter(f => f.endsWith('.broken.ts'))
     .forEach(fn => {
