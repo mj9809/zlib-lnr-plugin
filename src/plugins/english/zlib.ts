@@ -15,7 +15,7 @@ class Zlibrary_plugin implements Plugin.PluginBase {
   id = 'zlibrary';
   name = 'Z-Library';
   icon = 'src/en/zlib/zlib-1.png';
-  site = 'https://z-lib.fm';
+  site = 'https://zlib.bz';
   version = '1.0.2';
   filters: Filters | undefined = undefined;
   imageRequestInit?: Plugin.ImageRequestInit | undefined = undefined;
